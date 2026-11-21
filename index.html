@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tsumi Privacy Policy</title>
+<style>
+  body { font: 16px/1.6 -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; color: #1a231e; background: #f7f3e9; margin: 0; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 28px; margin-bottom: 4px; } h2 { font-size: 20px; margin-top: 32px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; } td, th { border: 1px solid #d8d2c2; padding: 8px; text-align: left; vertical-align: top; }
+  .table-wrap { overflow-x: auto; }
+  .muted { color: #5b6660; }
+  a { color: #2f6b45; }
+</style>
+</head>
+<body>
+<main>
+<h1>Tsumi Privacy Policy</h1>
+<p class="muted">Last updated: 21 November 2026</p>
+
+<p>Tsumi ("the app", "we") is an Android app that shows health scores for grocery products while you shop in
+Blinkit, Zepto, Swiggy Instamart and BigBasket. This policy explains what the app reads, what it stores, and what
+leaves your phone. Developer: <strong>happycactus</strong>. Contact: <strong>riddhikumari.8998@gmail.com</strong>.</p>
+
+<h2>1. Accessibility Service</h2>
+<p>Tsumi uses Android's AccessibilityService API. It is <strong>not</strong> an accessibility tool for people with
+disabilities. We use it only to read what is shown on screen in the grocery apps you choose, so we can show a score
+next to each product. Before you turn it on, the app shows you what it reads and asks for your agreement.</p>
+<ul>
+  <li><strong>What it reads:</strong> on-screen text in Blinkit, Zepto, Swiggy Instamart and BigBasket only:
+    product names, ingredients, nutrition information and cart contents. Tsumi ignores other apps. It skips
+    editable and password fields and redacts text that looks like personal details, but other text visible on a
+    grocery app screen can be processed on your phone.</li>
+  <li><strong>Screenshots:</strong> when a product's ingredients are shown only as an image, Tsumi takes a screenshot
+    of that grocery app and reads the label with on-device text recognition (Google ML Kit, which runs on the
+    phone). The screenshot image is processed in memory and discarded right after recognition; it is never saved
+    or uploaded. The recognised text is kept in a small on-device log (section 2).</li>
+  <li><strong>Why:</strong> to score products, warn you about allergens and diet conflicts you set, and show your
+    weekly score, streaks and stickers. We do not use this data for advertising and we do not sell it.</li>
+</ul>
+
+<h2>2. What stays on your phone</h2>
+<p>These are stored only in the app's private storage on your device:</p>
+<ul>
+  <li>Activity records for your weekly statistics: products viewed, cart activity and scores.</li>
+  <li>A log of text recognised from label screenshots, limited to about 2 MB (older entries are removed). It is
+    kept only for troubleshooting label reading, is never uploaded and is excluded from Android backups.</li>
+  <li>Your preferences: allergies, diets, baby age, chosen apps, notification settings.</li>
+  <li>Notes you write when flagging a wrong score.</li>
+  <li>Your Google account email address, if you choose to connect it. It is only used to label the account in the
+    app; it does not create a Tsumi server account and is never sent to us.</li>
+</ul>
+<p>If Android backup is on for your phone, Android may include your preferences, scores and history in your Google
+account backup, so a new phone keeps your progress. The screenshot-text log and anything waiting to be shared are
+excluded. That backup is handled by Google under your Google account settings, not by us.</p>
+
+<h2>3. What leaves your phone</h2>
+<div class="table-wrap">
+<table>
+  <tr><th>Sent to</th><th>What</th><th>Why</th><th>Can you turn it off?</th></tr>
+  <tr>
+    <td>Tsumi shared product database (hosted on Supabase)</td>
+    <td><strong>Only if you choose to share</strong> (off by default): product name, ingredient list, nutrition
+      values, how the label was read, and a random ID created by the app. The ID is not linked to your name, email,
+      Google account or device hardware; it is used only to check that two different phones read the same label.</td>
+    <td>So labels read on one phone help rate the same product for everyone.</td>
+    <td>Yes. It stays off unless you say yes. Change it anytime in Settings &gt; "Help rate products for everyone".
+      Turning it off also deletes anything waiting to be sent.</td>
+  </tr>
+  <tr>
+    <td>Open Food Facts (search.openfoodfacts.org)</td>
+    <td>The name of a product you are viewing, when Tsumi does not already know it.</td>
+    <td>To look up its ingredients and nutrition.</td>
+    <td>Not separately. Turning off the accessibility service or uninstalling stops it.</td>
+  </tr>
+  <tr>
+    <td>Google ML Kit</td>
+    <td>SDK usage and diagnostic information, such as device and app details, a per-installation identifier,
+      performance metrics and error data. Images and recognised text are processed on the phone and not uploaded.</td>
+    <td>Google's maintenance and improvement of the SDK.</td>
+    <td>Not separately. Turning off the accessibility service stops new label reading.</td>
+  </tr>
+</table>
+</div>
+<p>As with any internet request, these services can see your device's IP address. Tsumi never sends your cart,
+orders, allergies, diets, history or Google email to us or to anyone else.</p>
+
+<h2>4. Sharing</h2>
+<p>We do not sell personal data and do not share it with advertisers or data brokers. Confirmed product
+information in the shared database (name, ingredients, nutrition) is shown to other Tsumi users. Random IDs and
+individual reports are never shown to anyone.</p>
+
+<h2>5. Security and retention</h2>
+<ul>
+  <li>Data sent over the network uses HTTPS. The shared database only accepts new reports from the app; the app
+    cannot read, change or delete reports, and the reports table is not publicly readable.</li>
+  <li><strong>Shared reports</strong> (including their random IDs) are deleted automatically
+    <strong>30 days</strong> after they are sent.</li>
+  <li><strong>Confirmed product information</strong> (a product's name, ingredients and nutrition that two or more
+    phones agreed on) is kept permanently so it can keep helping everyone. It contains no ID.</li>
+  <li><strong>On your phone</strong>, data stays until you clear it, clear the app's storage or uninstall.</li>
+</ul>
+
+<h2>6. Your choices</h2>
+<ul>
+  <li>Turn the accessibility service off anytime: Android Settings &gt; Accessibility &gt; Tsumi.</li>
+  <li>Turn product sharing on or off in the app's Settings.</li>
+  <li>Delete your on-device data: Tsumi Settings &gt; "Clear all data", Android Settings &gt; Apps &gt; Tsumi &gt;
+    Storage &gt; Clear data, or uninstall the app. To remove an existing Android backup, manage it in your Google
+    account backup settings.</li>
+  <li>To ask a question or request deletion of data, email <strong>riddhikumari.8998@gmail.com</strong>. We reply
+    and act on deletion requests within 30 days. Shared reports are deleted automatically within 30 days anyway.</li>
+</ul>
+
+<h2>7. Health information</h2>
+<p>Tsumi's scores are general information based on product labels and public nutrition guidelines. They are not
+medical advice. Tsumi is not a medical device and does not diagnose, treat or prevent any condition. Ask a qualified
+healthcare professional about allergies, infant feeding or other medical questions. Automated label reading and
+matching can be incomplete or wrong, so always check the product packaging.</p>
+
+<h2>8. Children</h2>
+<p>Tsumi is not directed at children under 13 and we do not knowingly collect data from them.</p>
+
+<h2>9. Third parties</h2>
+<p>Google ML Kit: <a href="https://developers.google.com/ml-kit/terms">terms and privacy</a> and
+<a href="https://developers.google.com/ml-kit/android-data-disclosure">Android data disclosure</a>.
+Open Food Facts: <a href="https://world.openfoodfacts.org/privacy">privacy policy</a>.
+Supabase (database hosting): <a href="https://supabase.com/privacy">privacy policy</a>.
+These providers have their own privacy practices.</p>
+
+<h2>10. Changes</h2>
+<p>If this policy changes, we will update this page and the date above, and tell you in the app about significant
+changes.</p>
+</main>
+</body>
+</html>
